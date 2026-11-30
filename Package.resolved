@@ -1,5 +1,5 @@
 {
-  "originHash" : "fad2da2876bbd3204f90f762971c80cebd2b3cc45b63884464fdf8be15a70290",
+  "originHash" : "dca2e6835ced365ec9716b0c52b9f0056f8184229e5851e854f373d2aaf14446",
   "pins" : [
     {
       "identity" : "cryptoswift",
@@ -25,7 +25,7 @@
       "location" : "https://github.com/tdocouto-cb/eudi-lib-ios-iso18013-security.git",
       "state" : {
         "branch" : "cleverbase-dev",
-        "revision" : "c441af8cf82ac169a62169a02225290f6840bbdd"
+        "revision" : "3f183ed4ce28a53f1b7a1a142355238064f5775b"
       }
     },
     {
